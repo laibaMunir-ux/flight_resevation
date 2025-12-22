@@ -4,7 +4,7 @@ from datetime import datetime
 import pyodbc
 
 # ---------------------------
-# CONFIG - edit these if needed
+# CONFIG 
 # ---------------------------
 DRIVER = "ODBC Driver 17 for SQL Server"
 SERVER = "DESKTOP-7LAPG1D\SQLEXPRESS"
